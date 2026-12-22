@@ -56,5 +56,5 @@ dotnet publish .\platforms\windows\NineSpirits.csproj -c Release -o .\publish
 
 ## 许可
 
-代码采用 [MIT License](LICENSE)。美术素材采用 [CC BY 4.0](ASSETS-LICENSE.md)。第三方运行时仍遵循各自许可证。
+代码和项目自有美术采用 [MIT + NO ANTHROPIC](LICENSE)。所有人均可按许可证使用，但 Anthropic 及代表其行事的人员不获得许可。该限制使它属于 source-available，而非 OSI 定义的开源许可证。第三方运行时仍遵循各自许可证。
 

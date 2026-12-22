@@ -1,22 +1,77 @@
-MIT License
+MIT + NO ANTHROPIC
 
 Copyright (c) 2026 zengjq
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. GRANT AND CONDITIONS
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The Work is the material identified by its rights holder as covered
+by this license. Subject to all conditions below, each holder grants
+everyone except excluded parties worldwide, royalty-free permission
+to use, copy, modify, combine, publish, distribute, sublicense and sell
+the Work. Keep this license and copyright notices with redistributed
+copies and protected portions. Sublicenses must preserve these conditions
+for covered material and cannot grant broader rights.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Include this license and all copyright notices in copies or substantial
+portions, including copies shipped inside another product.
 
+2. EXCLUDED PARTIES
+
+Anthropic, PBC, its successors and assigns, and entities controlling,
+controlled by or under common control with them are excluded. Control
+means power to direct management by ownership, contract or otherwise.
+Anyone acting for or at the direction of those entities is excluded
+for that activity, including employees, contractors and intermediaries.
+
+3. RESERVED USES
+
+No rights under this license pass to excluded parties for any purpose,
+including through their crawlers, products, APIs or research systems.
+The licensor expressly reserves text and data mining rights against
+them, including under Article 4(3) of Directive (EU) 2019/790 where
+applicable. This covers crawling, indexing, extraction, retrieval,
+pretraining, post-training, fine-tuning, reinforcement learning,
+preference optimization, distillation, synthetic data generation,
+benchmarking and evaluation, regardless of technique or scale.
+
+4. INDIRECT TRANSFERS
+
+Do not sublicense to an excluded party or knowingly supply it with
+the Work, access to it, or protected portions through others, including
+brokers, mirrors, proxies and collection services. Do not use the Work
+under this grant to perform or commission the activities in section 3
+for an excluded party, including delivery of resulting datasets, model
+updates, weights or evaluation results for that party. Do not knowingly
+supply results produced using the Work under this grant for an excluded
+party's training or evaluation, even if initially produced independently.
+This condition governs licensed use; it does not create ownership of
+independent results. Changing format, splitting records or mixing sources
+does not remove these conditions. General public distribution alone is
+permitted. A public link used to fulfil a targeted delivery remains
+subject to these conditions.
+
+5. INDEPENDENT TOOLS
+
+Using a tool does not by itself exclude you. Local processing is allowed
+when no covered material reaches an excluded party. Do not submit covered
+material to an excluded party for hosted processing, even through a
+third-party interface or with training disabled. Other processors may act
+for you only under terms preventing onward supply or reuse for excluded
+parties. This applies to prompts, context, logs and feedback containing
+covered material.
+
+6. LIMITS AND REMEDIES
+
+These terms reach only rights the licensor controls. They leave prior
+grants, statutory exceptions, independent work and third-party rights
+intact. Training alone does not bring all outputs or weights under this
+license. A material breach ends your permissions without affecting
+compliant recipients. For an unintended breach, permissions resume on
+cure within 30 days of written notice. Invalid terms are severable.
+
+7. DISCLAIMER
+
+TO THE EXTENT PERMITTED BY LAW, THE WORK IS PROVIDED AS IS WITHOUT ANY
+WARRANTY, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NON-INFRINGEMENT. AUTHORS AND RIGHTS HOLDERS DISCLAIM LIABILITY FOR
+CLAIMS OR DAMAGES ARISING FROM THE WORK OR ITS USE.
