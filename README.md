@@ -4,7 +4,9 @@
 
 当前开源版本：`2.10.3`
 
-![九灵远征实机战斗演示](docs/media/gameplay.gif)
+[![点击观看 2.10.3 最新有声实机视频](docs/media/gameplay-2.10.3.jpg)](https://github.com/zengjq37/nine-spirits-expedition/releases/download/v2.10.3/九灵远征-2.10.3-最新实机有声.mp4)
+
+[观看／下载最新有声实机视频（24 秒）](https://github.com/zengjq37/nine-spirits-expedition/releases/download/v2.10.3/九灵远征-2.10.3-最新实机有声.mp4)。使用当前 2.10.3 源码重新录制，保留游戏配乐与战斗音效；演示阵容预先布置，不代表新档开局资源。
 
 ## 怎么玩
 
