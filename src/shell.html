@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>萌宠大战僵尸 · 九灵远征</title>
+<style>/*CSS*/</style>
+<main id="game">
+<img id="garden" data-art="garden" alt="">
+<canvas width="1536" height="1024" aria-label="八列五路庭院，点空地放置宠物"></canvas>
+<img id="logo" data-art="title" alt="萌宠大战僵尸">
+<aside>
+<div id="supply" class="inset" title="饼干可以用来召唤宠物"><img data-art="bone" alt="饼干"><span id="money"></span></div>
+<div id="cards"></div>
+<button id="skill"><img data-art="paw" alt=""><span>巨爪出击</span></button>
+</aside>
+<div id="bar">
+<div class="plate" id="life" title="每只闯进家门的僵尸扣一颗心"></div>
+<div class="plate"><span id="wave"></span><div id="meter"><div id="progress"></div></div></div>
+<button id="speed" aria-label="切换速度">1×</button>
+<button id="sound" aria-label="切换音效"><svg viewBox="0 0 48 48"><path d="M4 17H13L26 6V42L13 31H4Z"/><path id="volume" d="M32 16Q39 24 32 32M38 10Q50 24 38 38" stroke="#fff8dc" stroke-width="4.5" stroke-linecap="round" fill="none"/></svg></button>
+<button id="pause" aria-label="暂停"><svg viewBox="0 0 48 48"><rect x="8" y="6" width="12" height="36" rx="3"/><rect x="28" y="6" width="12" height="36" rx="3"/></svg></button>
+</div>
+<button id="sigil" hidden title="击退敌人或手动拾取饼干充能。充满后按 Q 或点灵印，再点场上的宠物。释放后冷却 1 秒，期间不充能。"><img data-art="sigil" alt=""><b>灵印</b><div><i></i></div></button>
+<div id="incoming" hidden><img alt=""><span></span><b id="countdown"></b></div>
+<div id="bossGauge" hidden><img alt=""><b></b><div><i></i></div></div>
+<div id="streak"></div><button id="take" title="撤回一只宠物，返还一半饼干"><img data-art="carrier" alt=""><b>撤回宠物</b></button>
+<button id="start">开始战斗</button>
+<div hidden id="riftAlert" role="status"><div><img data-art="foe21" alt="">空间裂缝开启 · 毒鸦来袭</div></div>
+<div hidden id="tip" role="status"></div>
+<div hidden id="overlay"><div id="box"><img id="hero" alt=""><h1></h1><p></p><div id="settings"><button class="brown" id="motion"></button><button class="brown" id="music"></button></div><div class="difficulty" id="pauseDiff"></div><button class="action" id="resume">继续游戏</button><button class="action" id="reset">重新开始</button><button id="mapBack" class="brown">返回地图</button></div></div>
+<button class="brown" id="cancelPick" hidden>取消选择</button><div id="levelTitle"></div><div id="guide"></div>
+<section id="map">
+<div id="scene"><img id="banner" data-art="title" alt="萌宠大战僵尸"><button id="stoneBtn">灵石增幅<small></small></button><button id="islandBtn">东瀛岛<small>常驻 · 无尽</small></button><div id="chapter">九灵远征</div><div id="route"></div>
+<footer><button id="export">导出存档</button><button id="import">导入存档</button><input type="file" accept=".json" hidden id="file"><span id="saveState"></span><button id="market">商店 <span class="starCoin" aria-hidden="true">★</span><span id="balance"></span></button><button id="bag">背包</button><button id="mineBtn">金矿副本</button><button class="brown" id="help">作战手册</button></footer></div>
+<div id="story"><div id="zone"></div><h2 id="mission"></h2><p id="intro"></p><div id="rule"></div><div id="spot"></div>
+<div class="rowTitle">敌情侦察<button class="brown" id="enemyBook">僵尸图鉴</button></div><div id="foes"></div><div id="trait"></div>
+<div class="rowTitle">出战小队<button class="brown" id="petBook">宠物图鉴</button></div><div id="lineup"></div>
+<div class="difficulty" id="mapDiff"></div><div id="launch"><button id="enter" class="action"></button><button hidden id="fresh" class="brown">重新开始</button></div></div>
+</section><section id="panel" hidden><div id="paper"></div></section></main>
+<script>/*GAME*/</script>
+</html>

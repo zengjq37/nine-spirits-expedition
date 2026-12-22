@@ -1,0 +1,14 @@
+outputs/
+publish/
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
